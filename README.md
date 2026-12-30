@@ -19,6 +19,7 @@ Backend Technologies: Resources and frameworks like Node.js, Django, and Ruby on
 Database Management: Tools and libraries for working with databases, including MySQL, PostgreSQL, MongoDB, and Firebase.
 Frontend Build Tools: Tools like Webpack, Gulp, and Parcel for automating tasks, bundling assets, and optimizing performance.
 Testing and Debugging: Libraries and tools for unit testing, end-to-end testing, and debugging web applications.
+- [BestJSON](https://bestjson.com/) - Format, validate and inspect JSON API responses locally in the browser, without an account.
 Performance Optimization: Techniques and best practices for optimizing web application performance, including caching, minification, and image optimization.
 Security: Resources and libraries for implementing secure authentication, handling user data securely, and protecting against common web vulnerabilities.
 Installation
